@@ -1,0 +1,7 @@
+== session process pid 51684 comm: /var/folders/0k/7nfswfxj725c2gv6s_f_m5l00000gp/T//fm-lab.YgYu1C/fakeuser/.claude/remote/ccd-cli/2.1.346-eefd72e12a7e
+== bin: {run-worktree}/bin
+lock acquired: harness pid 51684
+acquire_rc=0
+lock: held by live harness pid 51684
+== state/.lock line1: 51684
+DONE

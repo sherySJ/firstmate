@@ -1,0 +1,7 @@
+== session process pid 53329 comm: /var/folders/0k/7nfswfxj725c2gv6s_f_m5l00000gp/T//fm-lab.YgYu1C/fakeuser/.claude/remote/ccd-cli/2.1.275
+== bin: {run-worktree}/bin
+lock acquired: harness pid 53329
+acquire_rc=0
+lock: held by live harness pid 53329
+== state/.lock line1: 53329
+DONE

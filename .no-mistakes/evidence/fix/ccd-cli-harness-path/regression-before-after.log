@@ -1,0 +1,4 @@
+new test test_desktop_app_ccd_cli_session_is_identified vs BASE (cbac7892) library:
+not ok - hashed: the desktop-app session was not found in the ancestry at all
+vs HEAD (d1b00999) library:
+ok - session-lock: a Claude desktop-app session is identified from its ccd-cli install path

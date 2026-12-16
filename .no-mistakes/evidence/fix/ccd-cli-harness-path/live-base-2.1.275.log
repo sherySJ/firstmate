@@ -1,0 +1,7 @@
+== session process pid 53740 comm: /var/folders/0k/7nfswfxj725c2gv6s_f_m5l00000gp/T//fm-lab.YgYu1C/fakeuser/.claude/remote/ccd-cli/2.1.275
+== bin: /var/folders/0k/7nfswfxj725c2gv6s_f_m5l00000gp/T//fm-base.tqnnBR/bin
+error: cannot locate harness process in ancestry
+acquire_rc=1
+lock: free
+== state/.lock line1: 
+DONE

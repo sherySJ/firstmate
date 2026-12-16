@@ -1,0 +1,9 @@
+== process: zsh
+== bin: {run-worktree}/bin
+lock acquired: harness pid 43078
+acquire_rc=0
+lock: held by live harness pid 43078
+== state/.lock line1:
+43078
+== self pid: 43078
+DONE
